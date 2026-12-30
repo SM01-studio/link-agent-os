@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "Stop": {
+      "command": "/bin/bash /Users/link/link/scripts/link-hook-stop.sh",
+      "timeout": 30
+    },
+    "SessionEnd": {
+      "command": "/bin/bash /Users/link/link/scripts/link-hook-session-end.sh",
+      "timeout": 60
+    }
+  }
+}

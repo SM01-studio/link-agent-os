@@ -1,0 +1,45 @@
+# === 个人数据 — 永不进 git ===
+
+# 记忆库（用户 的画像、习惯、坑、决定、项目）
+memory/
+
+# 会话全文原料库（五工具对话原文）
+.state/sessions-raw/
+
+# 运行时状态
+.state/*.last
+.state/*.json
+.state/*.err
+.state/*.log
+.state/extract-watermark.json
+.state/extract-last-run
+.state/pending-tasks.md
+
+# 归档（知识库 导出、完整档案）
+archive/
+
+# 样例库索引（含个人工程路径）
+exemplars/
+
+# 收件箱
+inbox/
+
+# reports（daily-scan 等运行时产物）
+reports/
+
+# 知识库 库（不在 repo 里）
+# /path/to/your/vault/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.state/.*
+skills/flux3-image/
+skills/PPTX-PDF导出-SOP.md
+examples/skills/PPTX-PDF*
+
+# GitHub 脱敏副本（由 make-github-copy.sh 生成）
+.github-copy/

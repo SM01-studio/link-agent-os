@@ -1,0 +1,8 @@
+{
+  "hooks": {
+    "Stop": {
+      "command": "/bin/bash /Users/link/link/scripts/link-hook-stop.sh",
+      "timeout": 30
+    }
+  }
+}
