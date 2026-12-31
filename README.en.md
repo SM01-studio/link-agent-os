@@ -6,6 +6,10 @@ English | **[中文](README.md)**
 
 **Make AI your personal partner.**
 
+A cross-agent memory system in pure Markdown + git. Switch tools without losing memory, switch models without losing your partner.
+
+Not a clone (capped at you), not an advisor (suggests only) — a partner who works alongside you and levels you both up.
+
 You're using AI to get work done, but every time you have to re-explain who you are, your habits, your standards. Switch tools, start from zero. After months of use, the AI is still that generic AI — it doesn't know you better.
 
 Link Agent OS is a method that turns AI into your personal partner:
