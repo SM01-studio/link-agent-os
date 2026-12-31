@@ -4,11 +4,13 @@ English | **[中文](README.md)**
 
 ![Link Agent OS](docs/link-agent-os-cover.png)
 
-**Make AI your personal partner.**
+**Make AI your personal partner. 让 AI 成为你的个人搭档。**
 
 A cross-agent memory system in pure Markdown + git. Switch tools without losing memory, switch models without losing your partner.
+纯 Markdown + git 的跨工具记忆系统。换工具不丢记忆，换模型不丢搭档。
 
 Not a clone (capped at you), not an advisor (suggests only) — a partner who works alongside you and levels you both up.
+不是分身（上限是用户自己），不是参谋（只给建议不接手）——是一起干活、互相抬升的搭档。
 
 You're using AI to get work done, but every time you have to re-explain who you are, your habits, your standards. Switch tools, start from zero. After months of use, the AI is still that generic AI — it doesn't know you better.
 
